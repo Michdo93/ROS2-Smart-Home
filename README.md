@@ -73,6 +73,11 @@ ros2 launch sh_hand hand.launch.py simulate:=true                 # Kapitel 19, 
 ros2 launch sh_hand hand.launch.py simulate:=true ziel:=mqtt      # Kapitel 19, Home Assistant
 ```
 
+## Unterstützen
+
+Wenn Ihnen das Buch oder dieses Repository geholfen hat, freut sich der Autor über einen
+Kaffee: https://buymeacoffee.com/Michdo93
+
 ## Lizenz
 
 MIT
